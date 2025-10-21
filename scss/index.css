@@ -1,0 +1,129 @@
+@font-face {
+  font-family: "d-din";
+  font-style: normal;
+  font-weight: normal;
+  src: url("../fonts/D-DIN.woff") format("woff");
+}
+@font-face {
+  font-family: "D-DIN DIN-Italic";
+  font-style: normal;
+  font-weight: normal;
+  src: local("D-DIN DIN-Italic"), url("../fonts/D-DIN-Italic.woff") format("woff");
+}
+@font-face {
+  font-family: "D-DIN DIN-Bold";
+  font-style: normal;
+  font-weight: normal;
+  src: local("D-DIN DIN-Bold"), url("../fonts/D-DIN-Bold.woff") format("woff");
+}
+@font-face {
+  font-family: "D-DIN Condensed Regular";
+  font-style: normal;
+  font-weight: normal;
+  src: local("D-DIN Condensed Regular"), url("../fonts/D-DINCondensed.woff") format("woff");
+}
+@font-face {
+  font-family: "D-DIN Exp Regular";
+  font-style: normal;
+  font-weight: normal;
+  src: local("D-DIN Exp Regular"), url("../fonts/D-DINExp.woff") format("woff");
+}
+@font-face {
+  font-family: "D-DIN Exp DINExp-Italic";
+  font-style: normal;
+  font-weight: normal;
+  src: local("D-DIN Exp DINExp-Italic"), url("../fonts/D-DINExp-Italic.woff") format("woff");
+}
+@font-face {
+  font-family: "D-DIN Condensed DINCondensed-Bold";
+  font-style: normal;
+  font-weight: normal;
+  src: local("D-DIN Condensed DINCondensed-Bold"), url("../fonts/D-DINCondensed-Bold.woff") format("woff");
+}
+@font-face {
+  font-family: "D-DIN Exp DINExp-Bold";
+  font-style: normal;
+  font-weight: normal;
+  src: local("D-DIN Exp DINExp-Bold"), url("../fonts/D-DINExp-Bold.woff") format("woff");
+}
+section {
+  height: 100vh;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: "d-din";
+  margin: 0;
+  padding: 0;
+}
+
+#welcome {
+  color: #FFF;
+}
+#welcome h4 {
+  position: absolute;
+  width: 100%;
+  letter-spacing: 20px;
+  top: 540px;
+  text-align: center;
+  font-size: 60px;
+}
+#welcome h5 {
+  letter-spacing: 6px;
+  margin-top: 20px;
+  position: absolute;
+  text-align: center;
+  font-size: 20px;
+  top: 600px;
+  width: 100%;
+}
+
+#about {
+  color: #FFF;
+  position: relative;
+}
+#about h4 {
+  text-align: center;
+  font-size: 40px;
+  text-transform: uppercase;
+  color: #d5398a;
+}
+#about .left {
+  position: absolute;
+  top: 200px;
+  width: 100%;
+}
+#about .left p {
+  font-family: sans-serif;
+  font-size: 25px;
+  letter-spacing: 2px;
+  font-weight: 100;
+  margin-bottom: 80px;
+  text-align: center;
+  font-family: "d-din";
+  text-transform: uppercase;
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg width="150" height="150" id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 141.73 113.39"><path d="M113.39,85.04V0H0v113.39h28.35v-28.35c0,15.66,12.69,28.35,28.35,28.35h85.04v-28.35h-28.35ZM28.35,56.69v-28.35h28.35c-15.66,0-28.35,12.69-28.35,28.35ZM85.04,85.04h-28.35v-28.35h28.35v28.35Z"/></svg>') no-repeat 100px 50% 50%;
+  -webkit-mask-size: 20%;
+  /* Standard mask for Firefox */
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 141.73 113.39"><path d="M113.39,85.04V0H0v113.39h28.35v-28.35c0,15.66,12.69,28.35,28.35,28.35h85.04v-28.35h-28.35ZM28.35,56.69v-28.35h28.35c-15.66,0-28.35,12.69-28.35,28.35ZM85.04,85.04h-28.35v-28.35h28.35v28.35Z"/></svg>') no-repeat 50% 35%;
+          mask: url('data:image/svg+xml;utf8,<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 141.73 113.39"><path d="M113.39,85.04V0H0v113.39h28.35v-28.35c0,15.66,12.69,28.35,28.35,28.35h85.04v-28.35h-28.35ZM28.35,56.69v-28.35h28.35c-15.66,0-28.35,12.69-28.35,28.35ZM85.04,85.04h-28.35v-28.35h28.35v28.35Z"/></svg>') no-repeat 50% 35%;
+  mask-size: 20%;
+}
+
+footer {
+  padding: 100px 0px;
+  background: #FFF;
+}
+footer img {
+  margin: 20px auto;
+  display: block;
+}
+footer p {
+  text-align: center;
+  font-family: "d-din";
+  line-height: 30px;
+}/*# sourceMappingURL=index.css.map */
